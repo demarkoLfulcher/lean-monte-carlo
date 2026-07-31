@@ -4,7 +4,13 @@ defaultTargets = ["mcmc"]
 
 [[lean_lib]]
 name = "Mcmc"
+roots = ["Utils", "Pairwise", "Sequential", "Stats", "Mcmc"]
 
 [[lean_exe]]
 name = "mcmc"
 root = "Main"
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+rev = "main"
